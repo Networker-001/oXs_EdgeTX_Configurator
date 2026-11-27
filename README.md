@@ -56,7 +56,7 @@ Das Lua-Skript erkennt das aktive Empfängersystem vollautomatisch:
 
 Der **Pins-Tab** bildet alle **30 physischen GPIOs (`GPIO 0` bis `GPIO 29`)** des RP2040 übersichtlich als Farbraster ab und lädt die komplette Belegung per **7-Bit-komprimiertem 1-Paket-Schnellscan (`0x0A` / `0x0B`)** in einem Bruchteil einer Sekunde.
 
-![Tab 1: Pins-Übersicht und GPIO-Zuweisung](Bilder/lua-tab1-pins.jpg)
+![Tab 1: Pins-Übersicht und GPIO-Zuweisung](Bilder/Pins.jpg)
 
 * **Farbcodierung:** Freie Pins sind grau, belegte Pins farblich hervorgehoben; mögliche Doppelbelegungen werden sofort als Konflikt erkannt.
 * **Hardware-Filter:** Über das Filterfeld lassen sich gezielt bestimmte Pin-Gruppen (PWM-Ausgänge, UART/GPS, I2C, ADC, Konverter-Pin) anzeigen und zuweisen.
@@ -68,7 +68,7 @@ Der **Pins-Tab** bildet alle **30 physischen GPIOs (`GPIO 0` bis `GPIO 29`)** de
 
 Hier stehen alle grundlegenden System- und Sensor-Parameter nach Kategorien sortiert zur Verfügung (z. B. Protokoll-Auswahl, GPS-Typ, Vario-Typ, FailSafe-Verhalten, RTH-Einstellungen).
 
-![Tab 2: Allgemeine Parameter](Bilder/lua-tab2-param.jpg)
+![Tab 2: Allgemeine Parameter](Bilder/Params.jpg)
 
 * Alle Werte werden automatisch mit den im RP2040 hinterlegten Minimal-, Maximal- und Schrittweiten-Grenzen geladen.
 
@@ -78,7 +78,7 @@ Hier stehen alle grundlegenden System- und Sensor-Parameter nach Kategorien sort
 
 Im Reiter **Volt** werden die Spannungsteiler-Faktoren (`V1` bis `V4`), Stromsensor-Skalierung und Nullpunkt-Offsets eingestellt.
 
-![Tab 3: Spannungs- und Stromsensoren](Bilder/lua-tab3-volt.jpg)
+![Tab 3: Spannungs- und Stromsensoren](Bilder/Volt.jpg)
 
 * Ideal, um die Telemetrie-Spannung direkt am Modell mit einem Multimeter exakt abzugleichen.
 
@@ -88,7 +88,7 @@ Im Reiter **Volt** werden die Spannungsteiler-Faktoren (`V1` bis `V4`), Stromsen
 
 Steuert die Grundverstärkung (Gain) für **Quer- (Roll), Höhen- (Pitch) und Seitenruder (Yaw)** sowie die Wirkrichtung und Geberzuordnung.
 
-![Tab 4: Gyro-Einstellungen](Bilder/lua-tab4-gyro.jpg)
+![Tab 4: Gyro-Einstellungen](Bilder/Gyro.jpg)
 
 * Änderungen wirken sofort im RAM – so lässt sich die Kreiselwirkung direkt am Boden bei Ruderbewegungen kontrollieren.
 
@@ -98,7 +98,7 @@ Steuert die Grundverstärkung (Gain) für **Quer- (Roll), Höhen- (Pitch) und Se
 
 Konfiguriert die Stabilisierungsmodi (Aus, Dämpfung/Rate, Horizont-Hold/Attitude), maximale Schräglagenwinkel sowie die **Einbaulage** und **6-Lagen-Beschleunigungsmesser-Kalibrierung**.
 
-![Tab 5: Stabilisierung und Kalibrierung](Bilder/lua-tab5-stabi.jpg)
+![Tab 5: Stabilisierung und Kalibrierung](Bilder/Stabi.jpg)
 
 * **Schnellkalibrierung:** Horizontal- und Vertikal-Einbaulage sowie Gyro-Nullpunkt lassen sich per Knopfdruck auslösen.
 * **6-Lagen-Kalibrierung:** Geführte Erfassung aller 6 Raumlagen mit direkter Status-Rückmeldung vom RP2040.
@@ -109,7 +109,7 @@ Konfiguriert die Stabilisierungsmodi (Aus, Dämpfung/Rate, Horizont-Hold/Attitud
 
 Der **Mix-Tab** lernt die Mischer- und Servogeometrie deines Modells vollautomatisch ein – egal ob klassisches Leitwerk, V-Leitwerk, Delta/Nurflügel, Flaperons oder zwei getrennte Höhenruderservos.
 
-![Tab 6: Auto-Learn-Mischer](Bilder/lua-tab6-mix.jpg)
+![Tab 6: Auto-Learn-Mischer](Bilder/Mix.jpg)
 
 * Während des Lernvorgangs werden Neutralstellung, Endausschläge und Steueranteile aller 16 Kanäle direkt aus EdgeTX erfasst und im Flash des RP2040 gesichert.
 
@@ -119,7 +119,7 @@ Der **Mix-Tab** lernt die Mischer- und Servogeometrie deines Modells vollautomat
 
 Der letzte Tab fasst alle Systemaktionen zusammen und zeigt eine **Live-Liste aller ungespeicherten Änderungen** an.
 
-![Tab 7: Befehle und Änderungsliste](Bilder/lua-tab7-befehle.jpg)
+![Tab 7: Befehle und Änderungsliste](Bilder/Befehle.jpg)
 
 * **Änderungsliste (`Ungespeichert`):** Zeigt genau an, welche Parameter seit dem letzten Speichern verändert wurden.
 * **`Save Config`:** Speichert alle Einstellungen dauerhaft im Flash des RP2040.
