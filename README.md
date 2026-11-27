@@ -21,7 +21,7 @@ Das Lua-Skript erkennt das aktive Empfängersystem vollautomatisch:
 1. **Firmware auf den RP2040 flashen:**  
    Spiele eine aktuelle `.uf2`-Datei aus diesem Fork auf dein RP2040-Board auf (unterstützt `oxs_link` für CRSF, S.Port und F.Bus).
 2. **Lua-Skript herunterladen und auf die SD-Karte kopieren:**  
-   Lade den kompletten Ordner **`oXsConfig`** aus dem Repository-Verzeichnis **[`oXsConfig/`](lua/oXsConfig/)** herunter und kopiere ihn auf die SD-Karte deines EdgeTX-Senders nach:
+   Lade den kompletten Ordner **`oXsConfig`** aus dem Repository-Verzeichnis **[`lua/oXsConfig`](lua/oXsConfig/)** herunter und kopiere ihn auf die SD-Karte deines EdgeTX-Senders nach:
    ```text
    /SCRIPTS/TOOLS/oXsConfig/
    ```
